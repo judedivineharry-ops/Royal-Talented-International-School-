@@ -1,0 +1,6 @@
+{
+  "name": "Royal Talented International School — Management System",
+  "description": "Enterprise school management system for Royal Talented International School covering Nursery, Primary, Junior Secondary, and Senior Secondary divisions with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
